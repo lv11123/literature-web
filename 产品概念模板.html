@@ -1,0 +1,1940 @@
+<!doctype html>
+<html lang="en" data-visualize-standalone>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; style-src 'unsafe-inline' blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; img-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; font-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; media-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; worker-src blob:; connect-src blob: data:; frame-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Literature Product Concept</title>
+<style>:root{color-scheme:light dark;background:light-dark(rgb(255 255 255), rgb(24 24 24))}html,body{margin:0}body{box-sizing:border-box;padding:1rem;background:inherit}iframe{display:block;width:100%;height:calc(100vh - 2rem);margin:0 auto;border:0}</style>
+</head>
+<body>
+<iframe sandbox="allow-scripts" referrerpolicy="no-referrer" title="Literature Product Concept" srcdoc="&lt;!doctype html&gt;
+&lt;html lang=&quot;en&quot; data-visualize-standalone&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;meta name=&quot;referrer&quot; content=&quot;no-referrer&quot;&gt;
+&lt;meta http-equiv=&quot;Content-Security-Policy&quot; content=&quot;default-src &#x27;none&#x27;; script-src &#x27;unsafe-inline&#x27; &#x27;unsafe-eval&#x27; &#x27;wasm-unsafe-eval&#x27; blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; style-src &#x27;unsafe-inline&#x27; blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; img-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; font-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; media-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; worker-src blob:; connect-src blob: data:; frame-src &#x27;none&#x27;; object-src &#x27;none&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;&quot;&gt;
+&lt;title&gt;Literature Product Concept&lt;/title&gt;
+&lt;style&gt;:root {
+  color-scheme: light dark;
+  background-color: var(
+    --background,
+    var(--color-background-primary, light-dark(rgb(255 255 255), rgb(24 24 24)))
+  ) !important;
+
+  /* Agent-facing contract; keep in sync with SKILL.md. */
+  --background: var(
+    --color-background-primary,
+    light-dark(rgb(255 255 255), rgb(24 24 24))
+  );
+  --foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --card: color-mix(in oklab, var(--foreground) 5%, var(--background));
+  --card-foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --popover: var(
+    --color-background-secondary,
+    light-dark(rgb(255 255 255), rgb(45 45 45))
+  );
+  --popover-foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --primary: var(
+    --color-text-info,
+    light-dark(rgb(51 156 255), rgb(131 195 255))
+  );
+  --primary-foreground: var(
+    --color-text-inverse,
+    light-dark(rgb(255 255 255), rgb(13 13 13))
+  );
+  --secondary: var(
+    --color-background-secondary,
+    light-dark(rgb(255 255 255 / 96%), rgb(54 54 54 / 96%))
+  );
+  --secondary-foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --muted: color-mix(in srgb, var(--foreground) 10%, transparent);
+  --muted-foreground: var(
+    --color-text-secondary,
+    light-dark(rgb(26 28 31 / 49.4%), rgb(255 255 255 / 49.8%))
+  );
+  --accent: var(
+    --color-background-info,
+    light-dark(rgb(229 242 255), rgb(13 39 63))
+  );
+  --accent-foreground: var(
+    --color-text-info,
+    light-dark(rgb(51 156 255), rgb(131 195 255))
+  );
+  --destructive: var(
+    --color-text-warning,
+    light-dark(rgb(226 85 7), rgb(255 133 73))
+  );
+  --border: var(
+    --color-border-secondary,
+    light-dark(rgb(26 28 31 / 8%), rgb(255 255 255 / 8.2%))
+  );
+  --input: var(
+    --color-border-primary,
+    light-dark(
+      rgb(26 28 31 / 11.8%),
+      color-mix(in oklab, rgb(0 0 0) 10%, transparent)
+    )
+  );
+  --ring: var(
+    --color-ring-primary,
+    light-dark(rgb(51 156 255), rgb(131 195 255 / 76%))
+  );
+  --font-size-base: var(--font-text-md-size, 14px);
+  --blue: light-dark(rgb(51 156 255), rgb(51 156 255));
+  --orange: light-dark(rgb(226 85 7), rgb(251 106 34));
+  --green: light-dark(rgb(0 162 64), rgb(64 201 119));
+  --red: light-dark(rgb(224 46 42), rgb(255 103 100));
+  --purple: light-dark(rgb(146 79 247), rgb(173 123 249));
+  --yellow: light-dark(rgb(255 195 0), rgb(255 210 64));
+  --viz-series-1: var(--primary);
+  --viz-series-2: light-dark(rgb(243 136 59), rgb(245 154 86));
+  --viz-series-3: light-dark(rgb(93 201 119), rgb(116 213 139));
+  --viz-series-4: light-dark(rgb(235 119 177), rgb(240 143 192));
+  --viz-series-5: light-dark(rgb(155 121 236), rgb(170 145 239));
+  --viz-series-6: light-dark(rgb(58 185 177), rgb(90 203 194));
+
+  /* Internal implementation variables; not part of the agent contract. */
+  --font-sans: -apple-system, system-ui, &quot;Segoe UI&quot;, sans-serif;
+  --font-mono:
+    ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;,
+    monospace;
+  --font-size-normal: max(11px, var(--font-size-base));
+  --font-size-tooltip: calc(var(--font-size-base) - 1px);
+  --font-size-small: max(11px, calc(var(--font-size-base) - 2px));
+  --font-size-h1: calc(var(--font-size-normal) * 1.7142857143);
+  --font-size-h2: calc(var(--font-size-normal) * 1.4285714286);
+  --font-size-h3: calc(var(--font-size-normal) * 1.2857142857);
+  --font-weight-normal: 430;
+  --font-weight-medium: 500;
+  --icon-size: 16px;
+  --line-height-normal: calc(var(--font-size-normal) * 1.5);
+  --line-height-tooltip: calc(var(--font-size-tooltip) * 1.4285714286);
+  --line-height-small: calc(var(--font-size-small) + 4px);
+  --corner-shape: round;
+  --radius: var(--border-radius-lg, 10px);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-2xl: calc(var(--radius) * 1.6);
+  --radius-full: 9999px;
+  --shadow-sm: 0 1px 2px -1px rgb(0 0 0 / 8%);
+  --checkmark-image: url(&quot;data:image/svg+xml,%3Csvg xmlns=&#x27;http://www.w3.org/2000/svg&#x27; viewBox=&#x27;0 0 17 17&#x27;%3E%3Cpath d=&#x27;M12.8961 3.64101C13.1297 3.41418 13.4984 3.37523 13.7779 3.56581C14.0571 3.75635 14.1554 4.11331 14.0299 4.41347L13.9615 4.53847L7.71151 13.7045C7.59411 13.8767 7.4063 13.9877 7.19881 14.0072C6.99136 14.0267 6.78564 13.9533 6.63826 13.806L2.88826 10.056L2.79842 9.9457C2.6192 9.67407 2.64927 9.30496 2.88826 9.06581C3.12738 8.82669 3.49647 8.79676 3.76815 8.97597L3.8785 9.06581L7.03084 12.2182L12.8053 3.74941L12.8961 3.64101Z&#x27;/%3E%3C/svg%3E&quot;);
+
+  /* Legacy aliases; not part of the current agent contract. */
+  --viz-bg: transparent;
+  --viz-panel: var(--card);
+  --viz-border: var(--border);
+  --viz-text: var(--foreground);
+  --viz-muted: var(--muted-foreground);
+  --viz-accent: var(--primary);
+  --viz-accent-text: var(--primary-foreground);
+  --viz-accent-bg: var(--accent);
+  --viz-font-size: var(--font-size-base);
+  --viz-warning: var(--destructive);
+}
+
+:root[data-theme=&quot;light&quot;] {
+  color-scheme: light;
+}
+
+:root[data-theme=&quot;dark&quot;] {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html &gt; body {
+  /* Preserve MCP aliases for older inline renderers without creating :root cycles. */
+  --color-background-primary: var(
+    --background,
+    light-dark(rgb(255 255 255), rgb(24 24 24))
+  );
+  --color-text-primary: var(
+    --foreground,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --color-border-secondary: var(
+    --border,
+    light-dark(rgb(26 28 31 / 8%), rgb(255 255 255 / 8.2%))
+  );
+
+  margin: 0;
+  padding: var(--visualize-paint-gutter, 0px);
+  color: var(--foreground);
+  background: transparent !important;
+  font-family: var(--font-sans) !important;
+  font-size: var(--font-size-normal);
+  font-weight: var(--font-weight-normal);
+  line-height: var(--line-height-normal);
+}
+
+a {
+  color: color-mix(in srgb, var(--viz-accent) 80%, var(--viz-text) 20%);
+  cursor: pointer;
+  font-weight: var(--font-weight-medium, 500);
+  text-decoration: none;
+  text-underline-offset: 2px;
+}
+
+a:is(:hover, :focus-visible) {
+  text-decoration-line: underline;
+  text-decoration-style: dashed;
+  text-decoration-thickness: 0.5px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin-block: 0;
+}
+
+h1 {
+  font-size: var(--font-size-h1);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.25;
+}
+
+h2 {
+  font-size: var(--font-size-h2);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.25;
+}
+
+h3,
+h4,
+h5,
+h6 {
+  font-size: var(--font-size-h3);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.3;
+}
+
+b,
+strong,
+th {
+  font-weight: var(--font-weight-medium);
+}
+
+code:not(pre code) {
+  display: inline;
+  padding: 1px 6px;
+  border-radius: var(--radius-sm);
+  corner-shape: var(--corner-shape);
+  background: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 0.92em;
+  overflow-wrap: anywhere;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  word-break: break-word;
+}
+
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  color: var(--foreground);
+  font: inherit;
+  text-align: start;
+}
+
+.table :is(th, td) {
+  padding-block: 10px;
+  padding-inline: 0 24px;
+  overflow-wrap: anywhere;
+  border-bottom: 1px solid var(--border);
+  text-align: start;
+  vertical-align: top;
+}
+
+.table-responsive &gt; .table :is(th, td) {
+  overflow-wrap: break-word;
+}
+
+.table :is(th, td):last-child {
+  padding-inline-end: 0;
+}
+
+.table :is(caption, thead th) {
+  font-weight: 600;
+}
+
+.table thead th {
+  padding-block: 8px;
+  border-bottom-color: color-mix(in srgb, var(--foreground) 16%, transparent);
+}
+
+.table tbody tr:last-child :is(th, td) {
+  border-bottom: 0;
+}
+
+.table.table-sm :is(th, td) {
+  padding-block: 6px;
+}
+
+.table.table-sm :is(th, td):not(:last-child) {
+  padding-inline-end: 16px;
+}
+
+.table :is(.text-end, [align=&quot;right&quot;]) {
+  text-align: end;
+  font-variant-numeric: tabular-nums;
+}
+
+.table :is(.text-center, [align=&quot;center&quot;]) {
+  text-align: center;
+}
+
+.table .text-nowrap {
+  white-space: nowrap;
+}
+
+#widget {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  padding: 0;
+  background: transparent !important;
+}
+
+.card {
+  min-width: 0;
+  padding: 12px;
+  overflow: hidden;
+  overflow-wrap: break-word;
+  border-radius: var(--radius-2xl);
+  corner-shape: var(--corner-shape);
+  color: var(--card-foreground);
+  background: var(--card);
+}
+
+#widget &gt; :not(.card, .progress) {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.tooltip {
+  position: fixed;
+  z-index: 50;
+  top: 0;
+  left: 0;
+  width: max-content;
+  max-width: min(
+    20rem,
+    var(--tooltip-available-width, calc(100vw - 10px)),
+    calc(100vw - 10px)
+  );
+  max-height: min(
+    var(--tooltip-available-height, calc(100vh - 10px)),
+    calc(100vh - 10px)
+  );
+  padding: 4px 8px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  corner-shape: var(--corner-shape);
+  color: var(--popover-foreground);
+  background: var(--popover);
+  box-shadow: none;
+  font-size: var(--font-size-tooltip);
+  line-height: var(--line-height-tooltip);
+  overflow-wrap: break-word;
+  white-space: normal;
+  pointer-events: none;
+  user-select: none;
+}
+
+.viz-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(max(180px, 24%), 1fr));
+  gap: 10px;
+}
+
+.viz-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.viz-stat-value {
+  font-size: var(--font-size-h2);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.25;
+}
+
+.viz-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+hr {
+  width: 100%;
+  height: 1px;
+  margin-block: 6px;
+  border: 0;
+  background: var(--border);
+}
+
+.nav {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 4px;
+}
+
+.progress {
+  display: flex;
+  height: 8px;
+  margin-block: calc((var(--line-height-normal, 1.5em) - 8px) / 2);
+  overflow: hidden;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--muted);
+}
+
+.progress-bar:only-child {
+  border-radius: var(--radius-full);
+}
+
+.progress-bar {
+  height: 100%;
+  flex-shrink: 0;
+  border: 0;
+  background: var(--viz-series-1);
+}
+
+.viz-badge {
+  padding: 3px 8px;
+  border-radius: var(--radius-full);
+  color: var(--accent-foreground);
+  background: var(--accent);
+  font-weight: var(--font-weight-medium);
+}
+
+small,
+.text-small,
+.viz-badge {
+  font-size: var(--font-size-small);
+  line-height: var(--line-height-small);
+}
+
+.text-muted {
+  color: var(--muted-foreground);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.viz-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.viz-controls &gt; .form-label {
+  display: grid;
+  min-width: min(100%, 260px);
+  flex: 1 1 280px;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 2px 12px;
+  margin-bottom: 0;
+}
+
+.viz-controls &gt; .form-label &gt; :is(.form-control, .form-range, .form-select) {
+  grid-column: 1 / -1;
+}
+
+.btn,
+.nav-link,
+.form-check-input,
+.form-control,
+.form-range,
+.form-select {
+  font: inherit;
+}
+
+.btn,
+.nav-link {
+  appearance: button;
+  display: inline-flex;
+  inline-size: fit-content;
+  max-inline-size: 100%;
+  min-height: 28px;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  margin: 0;
+  padding: 0 8px;
+  -webkit-app-region: no-drag;
+  border: 1px solid var(--input);
+  border-radius: var(--radius-lg);
+  corner-shape: var(--corner-shape);
+  color: var(--secondary-foreground);
+  background: var(--secondary);
+  cursor: var(--cursor-interaction, pointer);
+  text-align: center;
+  text-decoration: none;
+  white-space: nowrap;
+  user-select: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+.btn:is(.btn-block, .viz-tile) {
+  inline-size: 100%;
+}
+
+.btn.viz-tile {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+
+a.btn {
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.btn:not(:disabled):hover,
+.nav-link:not(:disabled):not([aria-disabled=&quot;true&quot;]):hover {
+  background: color-mix(in srgb, var(--foreground) 6%, var(--secondary));
+}
+
+.btn-primary {
+  border-color: transparent;
+  color: var(--primary-foreground);
+  background: var(--foreground);
+  background-clip: padding-box;
+}
+
+.btn-primary .text-muted {
+  color: color-mix(in srgb, var(--primary-foreground) 50%, transparent);
+}
+
+.btn-primary:not(:disabled):hover {
+  background: color-mix(in srgb, var(--foreground) 80%, transparent);
+  background-clip: padding-box;
+}
+
+.btn-ghost {
+  border-color: transparent;
+  color: var(--muted-foreground);
+  background: transparent;
+}
+
+.btn-ghost:not(:disabled):hover {
+  color: var(--foreground);
+  background: color-mix(in srgb, var(--foreground) 6%, var(--secondary));
+}
+
+.nav-pills .nav-link {
+  min-width: 0;
+  border-color: transparent;
+  color: var(--muted-foreground);
+  background: transparent;
+}
+
+.nav-justified .nav-link {
+  flex: 1 1 0;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+
+.nav-pills .nav-link.active {
+  color: var(--foreground);
+  background: var(--muted);
+}
+
+.btn:disabled,
+.nav-link:disabled,
+.nav-link[aria-disabled=&quot;true&quot;] {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+[data-lucide] {
+  stroke-width: 1.6;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--foreground);
+}
+
+.form-control {
+  display: block;
+  width: 100%;
+  min-height: 28px;
+  padding: 0 8px;
+  outline: none;
+  border: 1px solid var(--input);
+  border-radius: var(--radius-lg);
+  corner-shape: var(--corner-shape);
+  color: var(--foreground);
+  background: var(--secondary);
+}
+
+.form-control::placeholder {
+  color: var(--muted-foreground);
+}
+
+.form-control[type=&quot;file&quot;] {
+  padding: 0;
+  overflow: hidden;
+  cursor: var(--cursor-interaction, pointer);
+}
+
+.form-control[type=&quot;file&quot;]::file-selector-button {
+  min-height: 26px;
+  margin-right: 8px;
+  padding: 0 8px;
+  border: 0;
+  border-right: 1px solid var(--input);
+  color: var(--secondary-foreground);
+  background: var(--secondary);
+  cursor: inherit;
+  font: inherit;
+}
+
+.form-control[type=&quot;file&quot;]:not(:disabled):hover::file-selector-button {
+  background: color-mix(in srgb, var(--foreground) 6%, var(--secondary));
+}
+
+.form-control-color[type=&quot;color&quot;] {
+  width: 40px;
+  height: 28px;
+  padding: 3px;
+  cursor: var(--cursor-interaction, pointer);
+}
+
+.form-control-color[type=&quot;color&quot;]::-webkit-color-swatch-wrapper {
+  padding: 0;
+}
+
+.form-control-color[type=&quot;color&quot;]::-webkit-color-swatch {
+  border: 0;
+  border-radius: calc(var(--radius-lg) - 4px);
+  corner-shape: var(--corner-shape);
+}
+
+textarea.form-control {
+  height: auto;
+  min-height: 72px;
+  padding: 8px 10px;
+  resize: vertical;
+}
+
+.form-control:focus-visible {
+  border-color: var(--ring);
+  box-shadow: inset 0 0 0 1px var(--ring);
+}
+
+.form-control:disabled,
+.form-select:disabled {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+.form-select {
+  appearance: none;
+  display: block;
+  width: 100%;
+  min-height: 28px;
+  margin: 0;
+  padding: 0 32px 0 8px;
+  outline: none;
+  border: 1px solid var(--input);
+  border-radius: var(--radius-lg);
+  corner-shape: var(--corner-shape);
+  color: var(--foreground);
+  background-color: var(--secondary);
+  background-image:
+    linear-gradient(45deg, transparent 50%, var(--muted-foreground) 50%),
+    linear-gradient(135deg, var(--muted-foreground) 50%, transparent 50%);
+  background-position:
+    calc(100% - 14px) 50%,
+    calc(100% - 10px) 50%;
+  background-repeat: no-repeat;
+  background-size: 4px 4px;
+  cursor: var(--cursor-interaction, default);
+}
+
+.form-select:not(:disabled):hover {
+  background-color: color-mix(in srgb, var(--foreground) 6%, var(--secondary));
+}
+
+.form-select:focus-visible {
+  border-color: var(--ring);
+  box-shadow: inset 0 0 0 1px var(--ring);
+}
+
+.form-check {
+  display: flex;
+  min-height: 20px;
+  align-items: center;
+  gap: 6px;
+}
+
+.form-check-input {
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  flex: 0 0 auto;
+  margin: 0;
+  border: 1px solid var(--input);
+  color: var(--primary-foreground);
+  background-color: transparent;
+  cursor: var(--cursor-interaction, default);
+  transition:
+    background-color 150ms,
+    border-color 150ms,
+    box-shadow 150ms;
+}
+
+.form-check:not(.form-switch) .form-check-input[type=&quot;checkbox&quot;] {
+  border-color: var(--input);
+  border-radius: var(--radius-sm);
+  corner-shape: var(--corner-shape);
+  background-color: var(--secondary);
+  box-shadow: var(--shadow-sm);
+}
+
+.form-check:not(.form-switch)
+  .form-check-input:not(:disabled):not(:checked):hover {
+  background-color: var(--card);
+}
+
+.form-check:not(.form-switch) .form-check-input[type=&quot;checkbox&quot;]:checked {
+  border-color: var(--primary);
+  background-color: var(--primary);
+}
+
+.form-check:not(.form-switch)
+  .form-check-input[type=&quot;checkbox&quot;]:checked::before {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: var(--primary-foreground);
+  content: &quot;&quot;;
+  mask: var(--checkmark-image) center / 12px 12px no-repeat;
+}
+
+.form-check-input[type=&quot;radio&quot;] {
+  width: 14px;
+  height: 14px;
+  border-radius: var(--radius-full);
+}
+
+.form-check-input[type=&quot;radio&quot;]:checked {
+  border: 2px solid var(--primary);
+  background:
+    radial-gradient(circle, var(--primary-foreground) 0 2.5px, transparent 3px),
+    var(--primary);
+}
+
+.form-check:not(.form-switch) .form-check-input:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+.form-check:not(.form-switch) .form-check-input:disabled {
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+.form-check:not(.form-switch) .form-check-input:disabled + .form-check-label {
+  cursor: not-allowed;
+}
+
+.form-switch .form-check-input:disabled,
+.form-switch .form-check-input:disabled + .form-check-label {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.form-check-label {
+  color: var(--foreground);
+  cursor: var(--cursor-interaction, default);
+}
+
+.form-switch .form-check-input {
+  position: relative;
+  width: 32px;
+  height: 20px;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--muted);
+  box-shadow: none;
+  transition: background-color 200ms cubic-bezier(0, 0, 0.2, 1);
+}
+
+.form-switch .form-check-input::before {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 16px;
+  height: 16px;
+  box-sizing: border-box;
+  border: 1px solid light-dark(var(--primary-foreground), var(--foreground));
+  border-radius: var(--radius-full);
+  background: light-dark(var(--primary-foreground), var(--foreground));
+  box-shadow: var(--shadow-sm);
+  content: &quot;&quot;;
+  transform: translate(2px, -50%);
+  transition: transform 200ms cubic-bezier(0, 0, 0.2, 1);
+}
+
+.form-switch .form-check-input:checked {
+  background: var(--primary);
+}
+
+.form-switch .form-check-input:checked::before {
+  transform: translate(14px, -50%);
+}
+
+.form-switch .form-check-input:focus-visible {
+  box-shadow: 0 0 0 2px var(--ring);
+}
+
+.form-range {
+  appearance: none;
+  display: block;
+  width: 100%;
+  height: 28px;
+  flex: 1;
+  margin: 0;
+  padding: 0;
+  outline: none;
+  border: 0;
+  accent-color: var(--primary);
+  background: linear-gradient(
+      color-mix(in srgb, var(--foreground) 7%, transparent),
+      color-mix(in srgb, var(--foreground) 7%, transparent)
+    )
+    center / 100% 2px no-repeat;
+}
+
+.form-range::-webkit-slider-runnable-track {
+  height: 28px;
+  background: transparent;
+}
+
+.form-range::-webkit-slider-thumb {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  margin-top: 4px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  background: light-dark(var(--primary-foreground), var(--foreground));
+}
+
+.form-range:focus-visible::-webkit-slider-thumb {
+  border-color: var(--ring);
+  box-shadow: inset 0 0 0 1px var(--ring);
+}
+
+.form-range::-moz-range-track {
+  height: 28px;
+  background: transparent;
+}
+
+.form-range::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  background: light-dark(var(--primary-foreground), var(--foreground));
+}
+
+.form-range:focus-visible::-moz-range-thumb {
+  border-color: var(--ring);
+  box-shadow: inset 0 0 0 1px var(--ring);
+}
+
+.form-range:disabled {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+.btn:not(.btn-primary, .viz-tile):is(
+  [aria-pressed=&quot;true&quot;],
+  [aria-selected=&quot;true&quot;],
+  .is-selected
+) {
+  border-color: var(--primary);
+  color: var(--primary-foreground);
+  background: var(--primary);
+}
+
+.btn.viz-tile:is([aria-pressed=&quot;true&quot;], [aria-selected=&quot;true&quot;], .is-selected) {
+  border-color: var(--primary);
+  box-shadow: inset 0 0 0 1px var(--primary);
+}
+
+.btn:focus-visible,
+.nav-link:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+@media (pointer: coarse) {
+  .btn,
+  .nav-link,
+  .form-control,
+  .form-select {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  /* Keep small-screen WebKit from zooming when a text field receives focus. */
+  .form-control,
+  .form-select {
+    font-size: max(16px, var(--font-size-normal));
+  }
+
+  .form-control[type=&quot;file&quot;]::file-selector-button {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .form-control-color[type=&quot;color&quot;] {
+    width: 44px;
+    height: 44px;
+  }
+
+  .form-control:is(
+    [type=&quot;date&quot;],
+    [type=&quot;datetime-local&quot;],
+    [type=&quot;month&quot;],
+    [type=&quot;time&quot;],
+    [type=&quot;week&quot;]
+  ) {
+    min-width: 0;
+    max-width: 100%;
+    padding-block: 8px;
+  }
+
+  .form-check {
+    min-height: 44px;
+    padding-inline: 15px;
+  }
+
+  .form-check-input {
+    position: relative;
+  }
+
+  .form-check-input::after {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 44px;
+    height: 44px;
+    content: &quot;&quot;;
+    transform: translate(-50%, -50%);
+  }
+
+  .form-check-label {
+    display: inline-flex;
+    min-width: 44px;
+    min-height: 44px;
+    align-items: center;
+  }
+
+  .form-range {
+    height: 44px;
+    touch-action: pan-y;
+  }
+
+  .form-range::-webkit-slider-runnable-track {
+    height: 44px;
+  }
+
+  .form-range::-moz-range-track {
+    height: 44px;
+  }
+
+  .form-range::-webkit-slider-thumb {
+    margin-top: 12px;
+  }
+}
+
+svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+#widget &gt; svg {
+  width: 100%;
+}
+
+/* Model-authored chart rules can otherwise stretch icons after these styles load. */
+svg.lucide {
+  display: block;
+  width: var(--icon-size) !important;
+  height: var(--icon-size) !important;
+  flex: none;
+  margin: 0 !important;
+  stroke-width: 1.6;
+}
+
+.text-warning,
+.text-destructive {
+  color: var(--destructive);
+}
+
+html&gt;body{padding:0}&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;div id=&quot;lit-product-concept&quot; aria-label=&quot;文献聚合搜索产品概念图&quot;&gt;
+  &lt;style&gt;
+    #lit-product-concept {
+      --lit-ink: light-dark(#172126, #edf4f2);
+      --lit-muted: light-dark(#68767a, #a9b7b5);
+      --lit-line: light-dark(#d9e2df, #334541);
+      --lit-panel: light-dark(#ffffff, #17231f);
+      --lit-soft: light-dark(#f2f6f4, #202f2b);
+      --lit-canvas: light-dark(#eaf0ed, #0f1815);
+      --lit-accent: light-dark(#087b6d, #63d2bd);
+      --lit-accent-soft: light-dark(#dcefeb, #1e4b43);
+      --lit-blue: light-dark(#3e68a8, #8eb4ee);
+      --lit-orange: light-dark(#ad6428, #f0aa6f);
+      --lit-danger: light-dark(#a74343, #eb9292);
+      color: var(--lit-ink);
+      width: 100%;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, sans-serif;
+      line-height: 1.45;
+    }
+    #lit-product-concept * { box-sizing: border-box; }
+    #lit-product-concept button,
+    #lit-product-concept input,
+    #lit-product-concept select,
+    #lit-product-concept textarea { font: inherit; }
+    #lit-product-concept button { cursor: pointer; }
+    .lit-shell {
+      min-height: 760px;
+      overflow: hidden;
+      border: 1px solid var(--lit-line);
+      border-radius: 8px;
+      background: var(--lit-canvas);
+      box-shadow: 0 18px 50px light-dark(rgba(32,54,48,.12), rgba(0,0,0,.34));
+    }
+    .lit-topbar {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      min-height: 58px;
+      padding: 0 20px;
+      border-bottom: 1px solid var(--lit-line);
+      background: var(--lit-panel);
+    }
+    .lit-brand { display: flex; align-items: center; gap: 10px; min-width: 174px; }
+    .lit-logo {
+      display: grid;
+      place-items: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 6px;
+      color: light-dark(#ffffff, #0f1815);
+      background: var(--lit-accent);
+    }
+    .lit-brand strong, .lit-title { font-weight: 500; }
+    .lit-nav { display: flex; align-self: stretch; gap: 5px; }
+    .lit-nav button {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      padding: 0 13px;
+      border: 0;
+      border-bottom: 2px solid transparent;
+      color: var(--lit-muted);
+      background: transparent;
+    }
+    .lit-nav button.active { color: var(--lit-ink); border-bottom-color: var(--lit-accent); }
+    .lit-top-actions { margin-left: auto; display: flex; align-items: center; gap: 8px; }
+    .lit-saved, .lit-login, .lit-quiet, .lit-primary, .lit-filter, .lit-page-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      min-height: 34px;
+      padding: 0 11px;
+      border-radius: 5px;
+      border: 1px solid var(--lit-line);
+      color: var(--lit-ink);
+      background: var(--lit-panel);
+    }
+    .lit-primary { border-color: var(--lit-accent); background: var(--lit-accent); color: light-dark(#ffffff, #0f1815); }
+    .lit-login { background: transparent; }
+    .lit-icon-only { width: 34px; padding: 0; }
+    .lit-saved-wrap { position: relative; }
+    .lit-saved-menu {
+      display: none;
+      position: absolute;
+      z-index: 20;
+      right: 0;
+      top: 40px;
+      width: 250px;
+      padding: 7px;
+      border: 1px solid var(--lit-line);
+      border-radius: 6px;
+      background: var(--lit-panel);
+      box-shadow: 0 14px 34px light-dark(rgba(28,50,44,.15), rgba(0,0,0,.4));
+    }
+    .lit-saved-menu.open { display: grid; }
+    .lit-saved-menu button { padding: 9px; border: 0; text-align: left; color: var(--lit-ink); background: transparent; border-radius: 4px; }
+    .lit-saved-menu button:hover { background: var(--lit-soft); }
+    .lit-saved-menu small { display: block; color: var(--lit-muted); }
+    .lit-view { display: none; }
+    .lit-view.active { display: block; }
+    .lit-discover { padding: 26px 28px 34px; }
+    .lit-intro { max-width: 720px; margin-bottom: 18px; }
+    .lit-intro h1 { margin: 0 0 5px; font-weight: 500; }
+    .lit-intro p { margin: 0; color: var(--lit-muted); }
+    .lit-search-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; max-width: 820px; }
+    .lit-search-field { position: relative; }
+    .lit-search-field &gt; i { position: absolute; left: 13px; top: 12px; color: var(--lit-muted); }
+    .lit-search-field input {
+      width: 100%;
+      min-height: 42px;
+      padding: 0 14px 0 40px;
+      border: 1px solid var(--lit-line);
+      border-radius: 6px;
+      outline: none;
+      color: var(--lit-ink);
+      background: var(--lit-panel);
+    }
+    .lit-search-field input:focus { border-color: var(--lit-accent); }
+    .lit-search-row .lit-primary { min-height: 42px; padding-inline: 18px; }
+    .lit-filterbar { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin: 16px 0 12px; }
+    .lit-filter { color: var(--lit-muted); }
+    .lit-filter.active { color: var(--lit-accent); border-color: var(--lit-accent); background: var(--lit-accent-soft); }
+    .lit-filter select { border: 0; outline: none; color: inherit; background: transparent; }
+    .lit-source-tabs { display: flex; gap: 4px; align-items: center; margin-right: 8px; }
+    .lit-source-tabs button { padding: 7px 9px; border: 0; border-radius: 4px; color: var(--lit-muted); background: transparent; }
+    .lit-source-tabs button.active { color: var(--lit-accent); background: var(--lit-accent-soft); }
+    .lit-more-panel {
+      display: none;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      max-width: 820px;
+      margin-bottom: 14px;
+      padding: 13px;
+      border: 1px solid var(--lit-line);
+      border-radius: 6px;
+      background: var(--lit-panel);
+    }
+    .lit-more-panel.open { display: grid; }
+    .lit-more-panel label { display: grid; gap: 5px; color: var(--lit-muted); }
+    .lit-more-panel select { min-height: 34px; border: 1px solid var(--lit-line); border-radius: 5px; color: var(--lit-ink); background: var(--lit-soft); }
+    .lit-external {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin: 12px 0 18px;
+      padding: 11px 13px;
+      border-left: 3px solid var(--lit-orange);
+      background: var(--lit-panel);
+    }
+    .lit-external strong { font-weight: 500; margin-right: 3px; }
+    .lit-external button { display: inline-flex; align-items: center; gap: 5px; padding: 5px 8px; border: 1px solid var(--lit-line); border-radius: 4px; color: var(--lit-muted); background: var(--lit-soft); }
+    .lit-external small { flex-basis: 100%; color: var(--lit-muted); }
+    .lit-content-grid { display: grid; grid-template-columns: minmax(0, 1fr) 330px; gap: 16px; align-items: start; }
+    .lit-results-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 0 2px 9px; }
+    .lit-results-head strong { font-weight: 500; }
+    .lit-results-head span { color: var(--lit-muted); }
+    .lit-results-head select { border: 0; outline: none; color: var(--lit-muted); background: transparent; }
+    .lit-result-list { border-top: 1px solid var(--lit-line); background: var(--lit-panel); }
+    .lit-result {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 12px;
+      padding: 15px 16px;
+      border: 0;
+      border-bottom: 1px solid var(--lit-line);
+      width: 100%;
+      color: var(--lit-ink);
+      text-align: left;
+      background: transparent;
+    }
+    .lit-result:hover, .lit-result.selected { background: var(--lit-accent-soft); }
+    .lit-result h2 { margin: 0 0 5px; font-weight: 500; }
+    .lit-authors, .lit-snippet { margin: 0; color: var(--lit-muted); }
+    .lit-snippet { margin-top: 7px; }
+    .lit-meta { display: flex; align-items: center; flex-wrap: wrap; gap: 7px 12px; margin-top: 8px; color: var(--lit-muted); }
+    .lit-meta span { display: inline-flex; align-items: center; gap: 4px; }
+    .lit-badge { display: inline-flex; align-items: center; gap: 4px; padding: 2px 6px; border-radius: 4px; color: var(--lit-accent); background: var(--lit-accent-soft); }
+    .lit-badge.neutral { color: var(--lit-muted); background: var(--lit-soft); }
+    .lit-result-side { display: flex; flex-direction: column; align-items: flex-end; gap: 8px; white-space: nowrap; }
+    .lit-source-count { color: var(--lit-muted); }
+    .lit-drawer {
+      overflow: hidden;
+      border: 1px solid var(--lit-line);
+      border-radius: 6px;
+      background: var(--lit-panel);
+    }
+    .lit-drawer-head, .lit-drawer-body { padding: 15px 16px; }
+    .lit-drawer-head { border-bottom: 1px solid var(--lit-line); }
+    .lit-drawer-head h2 { margin: 8px 0 6px; font-weight: 500; }
+    .lit-drawer-label { display: flex; align-items: center; justify-content: space-between; color: var(--lit-muted); }
+    .lit-drawer-body h3 { margin: 0 0 7px; font-weight: 500; }
+    .lit-drawer-body p { color: var(--lit-muted); }
+    .lit-data { display: grid; grid-template-columns: 1fr 1fr; gap: 11px; margin: 14px 0; }
+    .lit-data dt { color: var(--lit-muted); }
+    .lit-data dd { margin: 2px 0 0; overflow-wrap: anywhere; }
+    .lit-fulltext-state { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-top: 1px solid var(--lit-line); }
+    .lit-fulltext-state strong { color: var(--lit-accent); font-weight: 500; }
+    .lit-drawer-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; margin-top: 12px; }
+    .lit-drawer-actions .lit-primary { grid-column: 1 / -1; }
+    .lit-pagination { display: flex; align-items: center; justify-content: center; gap: 5px; padding: 17px 0 0; }
+    .lit-page-btn { min-width: 34px; padding: 0 8px; }
+    .lit-page-btn.active { color: light-dark(#ffffff, #0f1815); border-color: var(--lit-accent); background: var(--lit-accent); }
+    .lit-library { display: grid; grid-template-columns: 210px minmax(0, 1fr) 320px; min-height: 700px; }
+    .lit-library-side { padding: 22px 14px; border-right: 1px solid var(--lit-line); background: var(--lit-panel); }
+    .lit-library-side h2 { margin: 0 9px 14px; font-weight: 500; }
+    .lit-tree { display: grid; gap: 3px; }
+    .lit-tree button { display: flex; align-items: center; gap: 8px; width: 100%; padding: 8px 9px; border: 0; border-radius: 4px; text-align: left; color: var(--lit-muted); background: transparent; }
+    .lit-tree button.active { color: var(--lit-ink); background: var(--lit-accent-soft); }
+    .lit-tree .child { padding-left: 30px; }
+    .lit-library-main { padding: 22px; min-width: 0; }
+    .lit-library-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+    .lit-library-head h1 { margin: 0; font-weight: 500; }
+    .lit-library-tools { display: flex; gap: 7px; }
+    .lit-library-search { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; margin-bottom: 12px; }
+    .lit-library-search input { min-height: 38px; padding: 0 11px; border: 1px solid var(--lit-line); border-radius: 5px; color: var(--lit-ink); background: var(--lit-panel); }
+    .lit-status-tabs { display: flex; gap: 5px; margin-bottom: 13px; }
+    .lit-status-tabs button { padding: 7px 10px; border: 0; border-radius: 4px; color: var(--lit-muted); background: transparent; }
+    .lit-status-tabs button.active { color: var(--lit-ink); background: var(--lit-accent-soft); }
+    .lit-library-row { display: grid; grid-template-columns: 24px minmax(0, 1fr) auto; gap: 10px; padding: 14px 10px; border-bottom: 1px solid var(--lit-line); background: var(--lit-panel); }
+    .lit-library-row input { accent-color: var(--lit-accent); }
+    .lit-library-row h3 { margin: 0 0 4px; font-weight: 500; }
+    .lit-library-row p { margin: 0; color: var(--lit-muted); }
+    .lit-note-panel { padding: 18px; border-left: 1px solid var(--lit-line); background: var(--lit-panel); }
+    .lit-note-panel h2 { margin: 0 0 5px; font-weight: 500; }
+    .lit-note-panel p { margin: 0 0 11px; color: var(--lit-muted); }
+    .lit-note-panel textarea { width: 100%; min-height: 430px; resize: vertical; padding: 11px; border: 1px solid var(--lit-line); border-radius: 5px; outline: none; color: var(--lit-ink); background: var(--lit-soft); }
+    .lit-note-status { display: flex; align-items: center; justify-content: space-between; margin-top: 9px; color: var(--lit-muted); }
+    .lit-detail-page { display: grid; grid-template-columns: minmax(0, 1fr) 330px; min-height: 700px; }
+    .lit-detail-main { padding: 25px 28px; }
+    .lit-back { display: inline-flex; align-items: center; gap: 6px; padding: 0; border: 0; color: var(--lit-muted); background: transparent; }
+    .lit-paper-title { margin: 17px 0 7px; font-weight: 500; }
+    .lit-detail-authors { color: var(--lit-muted); }
+    .lit-detail-actions { display: flex; flex-wrap: wrap; gap: 7px; margin: 17px 0 22px; }
+    .lit-section { padding: 18px 0; border-top: 1px solid var(--lit-line); }
+    .lit-section h2 { margin: 0 0 9px; font-weight: 500; }
+    .lit-section p { margin: 0; color: var(--lit-muted); }
+    .lit-source-record { display: flex; justify-content: space-between; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--lit-line); }
+    .lit-source-record:last-child { border-bottom: 0; }
+    .lit-toast {
+      display: none;
+      position: absolute;
+      right: 24px;
+      bottom: 24px;
+      z-index: 30;
+      align-items: center;
+      gap: 7px;
+      padding: 10px 12px;
+      border-radius: 5px;
+      color: light-dark(#ffffff, #0f1815);
+      background: var(--lit-accent);
+      box-shadow: 0 12px 26px light-dark(rgba(25,47,41,.2), rgba(0,0,0,.38));
+    }
+    .lit-toast.show { display: flex; }
+    @media (max-width: 860px) {
+      .lit-topbar { gap: 10px; }
+      .lit-brand { min-width: auto; }
+      .lit-brand span, .lit-nav button span, .lit-saved span { display: none; }
+      .lit-content-grid, .lit-detail-page { grid-template-columns: 1fr; }
+      .lit-library { grid-template-columns: 150px minmax(0, 1fr); }
+      .lit-library .lit-note-panel { grid-column: 1 / -1; border-left: 0; border-top: 1px solid var(--lit-line); }
+      .lit-drawer { margin-top: 4px; }
+    }
+    @media (max-width: 580px) {
+      .lit-shell { border-radius: 0; }
+      .lit-topbar { flex-wrap: wrap; padding: 9px 12px; }
+      .lit-nav { order: 3; width: 100%; min-height: 40px; }
+      .lit-nav button { flex: 1; justify-content: center; }
+      .lit-nav button span { display: inline; }
+      .lit-discover, .lit-detail-main { padding: 19px 14px 28px; }
+      .lit-search-row { grid-template-columns: 1fr; }
+      .lit-more-panel { grid-template-columns: 1fr; }
+      .lit-content-grid { display: block; }
+      .lit-result { grid-template-columns: 1fr; }
+      .lit-result-side { align-items: flex-start; flex-direction: row; }
+      .lit-library { grid-template-columns: 1fr; }
+      .lit-library-side { border-right: 0; border-bottom: 1px solid var(--lit-line); }
+      .lit-tree { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .lit-tree .child { padding-left: 9px; }
+      .lit-library-main { padding: 16px 13px; }
+      .lit-note-panel { padding: 16px 13px; }
+    }
+  &lt;/style&gt;
+
+  &lt;div class=&quot;lit-shell&quot; style=&quot;position:relative&quot;&gt;
+    &lt;header class=&quot;lit-topbar&quot;&gt;
+      &lt;div class=&quot;lit-brand&quot;&gt;
+        &lt;div class=&quot;lit-logo&quot;&gt;&lt;i data-lucide=&quot;book-open&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/div&gt;
+        &lt;strong&gt;文献台&lt;/strong&gt;
+      &lt;/div&gt;
+      &lt;nav class=&quot;lit-nav&quot; aria-label=&quot;一级导航&quot;&gt;
+        &lt;button class=&quot;active&quot; data-view=&quot;discover&quot;&gt;&lt;i data-lucide=&quot;search&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;span&gt;发现文献&lt;/span&gt;&lt;/button&gt;
+        &lt;button data-view=&quot;library&quot;&gt;&lt;i data-lucide=&quot;library&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;span&gt;我的文献库&lt;/span&gt;&lt;/button&gt;
+      &lt;/nav&gt;
+      &lt;div class=&quot;lit-top-actions&quot;&gt;
+        &lt;div class=&quot;lit-saved-wrap&quot;&gt;
+          &lt;button class=&quot;lit-saved&quot; id=&quot;lit-saved-trigger&quot;&gt;&lt;i data-lucide=&quot;bookmark&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;span&gt;保存的检索&lt;/span&gt;&lt;i data-lucide=&quot;chevron-down&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/button&gt;
+          &lt;div class=&quot;lit-saved-menu&quot; id=&quot;lit-saved-menu&quot;&gt;
+            &lt;button&gt;&lt;strong&gt;多模态大模型&lt;/strong&gt;&lt;small&gt;近 5 年 · 仅开放获取&lt;/small&gt;&lt;/button&gt;
+            &lt;button&gt;&lt;strong&gt;代码生成模型&lt;/strong&gt;&lt;small&gt;全部年份 · OpenAlex + arXiv&lt;/small&gt;&lt;/button&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+        &lt;button class=&quot;lit-login&quot; id=&quot;lit-login&quot;&gt;&lt;i data-lucide=&quot;log-in&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;登录&lt;/button&gt;
+      &lt;/div&gt;
+    &lt;/header&gt;
+
+    &lt;section class=&quot;lit-view lit-discover active&quot; data-screen=&quot;discover&quot;&gt;
+      &lt;div class=&quot;lit-intro&quot;&gt;
+        &lt;h1&gt;找到相关论文，确认合法全文，再整理进自己的研究库&lt;/h1&gt;
+        &lt;p&gt;聚合 OpenAlex、Crossref 与 arXiv；其他数据库提供清晰的官网搜索入口。&lt;/p&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;lit-search-row&quot;&gt;
+        &lt;label class=&quot;lit-search-field&quot;&gt;
+          &lt;i data-lucide=&quot;search&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;
+          &lt;input value=&quot;multimodal large language models&quot; aria-label=&quot;输入论文关键词&quot;&gt;
+        &lt;/label&gt;
+        &lt;button class=&quot;lit-primary&quot; id=&quot;lit-search&quot;&gt;&lt;i data-lucide=&quot;search&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;搜索文献&lt;/button&gt;
+      &lt;/div&gt;
+
+      &lt;div class=&quot;lit-filterbar&quot;&gt;
+        &lt;div class=&quot;lit-source-tabs&quot; aria-label=&quot;站内数据源&quot;&gt;
+          &lt;button class=&quot;active&quot;&gt;全部来源&lt;/button&gt;
+          &lt;button&gt;OpenAlex&lt;/button&gt;
+          &lt;button&gt;Crossref&lt;/button&gt;
+          &lt;button&gt;arXiv&lt;/button&gt;
+        &lt;/div&gt;
+        &lt;label class=&quot;lit-filter&quot;&gt;&lt;i data-lucide=&quot;calendar-range&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;select aria-label=&quot;年份&quot;&gt;&lt;option&gt;近 5 年&lt;/option&gt;&lt;option&gt;近 3 年&lt;/option&gt;&lt;option&gt;不限年份&lt;/option&gt;&lt;/select&gt;&lt;/label&gt;
+        &lt;button class=&quot;lit-filter active&quot; id=&quot;lit-oa&quot;&gt;&lt;i data-lucide=&quot;unlock&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;开放获取&lt;/button&gt;
+        &lt;button class=&quot;lit-filter&quot; id=&quot;lit-more&quot;&gt;&lt;i data-lucide=&quot;sliders-horizontal&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;更多筛选&lt;/button&gt;
+        &lt;button class=&quot;lit-quiet&quot; id=&quot;lit-save&quot;&gt;&lt;i data-lucide=&quot;bookmark-plus&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;保存检索&lt;/button&gt;
+      &lt;/div&gt;
+
+      &lt;div class=&quot;lit-more-panel&quot; id=&quot;lit-more-panel&quot;&gt;
+        &lt;label&gt;搜索范围&lt;select&gt;&lt;option&gt;标题、摘要和关键词&lt;/option&gt;&lt;option&gt;开放全文&lt;/option&gt;&lt;/select&gt;&lt;/label&gt;
+        &lt;label&gt;文献类型&lt;select&gt;&lt;option&gt;全部类型&lt;/option&gt;&lt;option&gt;期刊论文&lt;/option&gt;&lt;option&gt;会议论文&lt;/option&gt;&lt;option&gt;预印本&lt;/option&gt;&lt;/select&gt;&lt;/label&gt;
+        &lt;label&gt;排序方式&lt;select&gt;&lt;option&gt;综合排序&lt;/option&gt;&lt;option&gt;最新发表&lt;/option&gt;&lt;option&gt;引用量&lt;/option&gt;&lt;/select&gt;&lt;/label&gt;
+      &lt;/div&gt;
+
+      &lt;div class=&quot;lit-external&quot;&gt;
+        &lt;strong&gt;前往其他数据库搜索&lt;/strong&gt;
+        &lt;button&gt;&lt;span&gt;知网&lt;/span&gt;&lt;i data-lucide=&quot;external-link&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/button&gt;
+        &lt;button&gt;&lt;span&gt;万方&lt;/span&gt;&lt;i data-lucide=&quot;external-link&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/button&gt;
+        &lt;button&gt;&lt;span&gt;Springer&lt;/span&gt;&lt;i data-lucide=&quot;external-link&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/button&gt;
+        &lt;button&gt;&lt;span&gt;IEEE Xplore&lt;/span&gt;&lt;i data-lucide=&quot;external-link&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/button&gt;
+        &lt;small&gt;以上来源暂不支持站内聚合，将携带当前关键词跳转至官方网站。&lt;/small&gt;
+      &lt;/div&gt;
+
+      &lt;div class=&quot;lit-content-grid&quot;&gt;
+        &lt;div&gt;
+          &lt;div class=&quot;lit-results-head&quot;&gt;
+            &lt;div&gt;&lt;strong&gt;1,248 条结果&lt;/strong&gt; &lt;span&gt;· 多来源合并后&lt;/span&gt;&lt;/div&gt;
+            &lt;select aria-label=&quot;结果排序&quot;&gt;&lt;option&gt;综合排序&lt;/option&gt;&lt;option&gt;最新发表&lt;/option&gt;&lt;option&gt;引用量&lt;/option&gt;&lt;/select&gt;
+          &lt;/div&gt;
+          &lt;div class=&quot;lit-result-list&quot; aria-live=&quot;polite&quot;&gt;
+            &lt;button class=&quot;lit-result selected&quot; data-paper=&quot;survey&quot;&gt;
+              &lt;div&gt;
+                &lt;h2&gt;Multimodal Large Language Models: A Survey&lt;/h2&gt;
+                &lt;p class=&quot;lit-authors&quot;&gt;Yuan Li, Yue Huang, Junnan Li et al. · ACM Computing Surveys · 2024&lt;/p&gt;
+                &lt;p class=&quot;lit-snippet&quot;&gt;A systematic review of multimodal large language models, covering architectures, training strategies, evaluation benchmarks and open research challenges...&lt;/p&gt;
+                &lt;div class=&quot;lit-meta&quot;&gt;&lt;span&gt;&lt;i data-lucide=&quot;quote&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;386 次引用&lt;/span&gt;&lt;span class=&quot;lit-badge&quot;&gt;&lt;i data-lucide=&quot;unlock&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;开放获取&lt;/span&gt;&lt;span&gt;OpenAlex · Crossref · arXiv&lt;/span&gt;&lt;/div&gt;
+              &lt;/div&gt;
+              &lt;div class=&quot;lit-result-side&quot;&gt;&lt;span class=&quot;lit-badge&quot;&gt;PDF 可用&lt;/span&gt;&lt;span class=&quot;lit-source-count&quot;&gt;3 个来源&lt;/span&gt;&lt;/div&gt;
+            &lt;/button&gt;
+            &lt;button class=&quot;lit-result&quot; data-paper=&quot;landscape&quot;&gt;
+              &lt;div&gt;
+                &lt;h2&gt;The Landscape of Open Multimodal Learning&lt;/h2&gt;
+                &lt;p class=&quot;lit-authors&quot;&gt;A. Chen, S. Wang, K. Zhang et al. · arXiv · 2023&lt;/p&gt;
+                &lt;p class=&quot;lit-snippet&quot;&gt;This paper maps the rapidly evolving landscape of open multimodal learning and compares the capabilities of representative model families...&lt;/p&gt;
+                &lt;div class=&quot;lit-meta&quot;&gt;&lt;span&gt;&lt;i data-lucide=&quot;quote&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;112 次引用&lt;/span&gt;&lt;span class=&quot;lit-badge&quot;&gt;&lt;i data-lucide=&quot;unlock&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;开放获取&lt;/span&gt;&lt;span&gt;OpenAlex · arXiv&lt;/span&gt;&lt;/div&gt;
+              &lt;/div&gt;
+              &lt;div class=&quot;lit-result-side&quot;&gt;&lt;span class=&quot;lit-badge&quot;&gt;PDF 可用&lt;/span&gt;&lt;span class=&quot;lit-source-count&quot;&gt;2 个来源&lt;/span&gt;&lt;/div&gt;
+            &lt;/button&gt;
+            &lt;button class=&quot;lit-result&quot; data-paper=&quot;grounding&quot;&gt;
+              &lt;div&gt;
+                &lt;h2&gt;Grounding Language Models with Visual Evidence&lt;/h2&gt;
+                &lt;p class=&quot;lit-authors&quot;&gt;L. Smith, R. Kumar et al. · IEEE Transactions on AI · 2022&lt;/p&gt;
+                &lt;p class=&quot;lit-snippet&quot;&gt;We investigate grounding strategies that connect language model outputs to visual evidence and evaluate their effect on factual reliability...&lt;/p&gt;
+                &lt;div class=&quot;lit-meta&quot;&gt;&lt;span&gt;&lt;i data-lucide=&quot;quote&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;59 次引用&lt;/span&gt;&lt;span class=&quot;lit-badge neutral&quot;&gt;&lt;i data-lucide=&quot;lock&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;仅元数据&lt;/span&gt;&lt;span&gt;OpenAlex · Crossref&lt;/span&gt;&lt;/div&gt;
+              &lt;/div&gt;
+              &lt;div class=&quot;lit-result-side&quot;&gt;&lt;span class=&quot;lit-badge neutral&quot;&gt;官网查看&lt;/span&gt;&lt;span class=&quot;lit-source-count&quot;&gt;2 个来源&lt;/span&gt;&lt;/div&gt;
+            &lt;/button&gt;
+          &lt;/div&gt;
+          &lt;nav class=&quot;lit-pagination&quot; aria-label=&quot;搜索结果分页&quot;&gt;
+            &lt;button class=&quot;lit-page-btn lit-icon-only&quot; aria-label=&quot;上一页&quot;&gt;&lt;i data-lucide=&quot;chevron-left&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/button&gt;
+            &lt;button class=&quot;lit-page-btn active&quot;&gt;1&lt;/button&gt;&lt;button class=&quot;lit-page-btn&quot;&gt;2&lt;/button&gt;&lt;button class=&quot;lit-page-btn&quot;&gt;3&lt;/button&gt;&lt;span&gt;...&lt;/span&gt;&lt;button class=&quot;lit-page-btn&quot;&gt;63&lt;/button&gt;
+            &lt;button class=&quot;lit-page-btn lit-icon-only&quot; aria-label=&quot;下一页&quot;&gt;&lt;i data-lucide=&quot;chevron-right&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/button&gt;
+          &lt;/nav&gt;
+        &lt;/div&gt;
+
+        &lt;aside class=&quot;lit-drawer&quot; aria-label=&quot;文献快速详情&quot;&gt;
+          &lt;div class=&quot;lit-drawer-head&quot;&gt;
+            &lt;div class=&quot;lit-drawer-label&quot;&gt;&lt;span&gt;快速详情&lt;/span&gt;&lt;span class=&quot;lit-badge&quot; id=&quot;lit-drawer-state&quot;&gt;开放获取&lt;/span&gt;&lt;/div&gt;
+            &lt;h2 id=&quot;lit-drawer-title&quot;&gt;Multimodal Large Language Models: A Survey&lt;/h2&gt;
+            &lt;p class=&quot;lit-authors&quot; id=&quot;lit-drawer-authors&quot;&gt;Yuan Li · Yue Huang · Junnan Li · 2024&lt;/p&gt;
+          &lt;/div&gt;
+          &lt;div class=&quot;lit-drawer-body&quot;&gt;
+            &lt;h3&gt;摘要&lt;/h3&gt;
+            &lt;p id=&quot;lit-drawer-abstract&quot;&gt;系统梳理多模态大语言模型的核心架构、训练方式、评测基准与未来研究方向。&lt;/p&gt;
+            &lt;dl class=&quot;lit-data&quot;&gt;&lt;div&gt;&lt;dt&gt;DOI&lt;/dt&gt;&lt;dd id=&quot;lit-doi&quot;&gt;10.1145/3658xxx&lt;/dd&gt;&lt;/div&gt;&lt;div&gt;&lt;dt&gt;引用量&lt;/dt&gt;&lt;dd id=&quot;lit-citations&quot;&gt;386&lt;/dd&gt;&lt;/div&gt;&lt;div&gt;&lt;dt&gt;年份&lt;/dt&gt;&lt;dd id=&quot;lit-year&quot;&gt;2024&lt;/dd&gt;&lt;/div&gt;&lt;div&gt;&lt;dt&gt;合并来源&lt;/dt&gt;&lt;dd id=&quot;lit-sources&quot;&gt;3 个&lt;/dd&gt;&lt;/div&gt;&lt;/dl&gt;
+            &lt;div class=&quot;lit-fulltext-state&quot;&gt;&lt;span&gt;全文获取&lt;/span&gt;&lt;strong id=&quot;lit-fulltext&quot;&gt;arXiv 开放 PDF&lt;/strong&gt;&lt;/div&gt;
+            &lt;div class=&quot;lit-drawer-actions&quot;&gt;
+              &lt;button class=&quot;lit-primary&quot; id=&quot;lit-detail-open&quot;&gt;&lt;i data-lucide=&quot;panel-right-open&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;查看完整详情&lt;/button&gt;
+              &lt;button class=&quot;lit-quiet&quot; id=&quot;lit-add&quot;&gt;&lt;i data-lucide=&quot;library-big&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;加入文献库&lt;/button&gt;
+              &lt;button class=&quot;lit-quiet&quot;&gt;&lt;i data-lucide=&quot;external-link&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;查看来源&lt;/button&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/aside&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;section class=&quot;lit-view lit-library&quot; data-screen=&quot;library&quot;&gt;
+      &lt;aside class=&quot;lit-library-side&quot;&gt;
+        &lt;h2&gt;层级标签&lt;/h2&gt;
+        &lt;div class=&quot;lit-tree&quot;&gt;
+          &lt;button class=&quot;active&quot;&gt;&lt;i data-lucide=&quot;tags&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;全部文献&lt;/button&gt;
+          &lt;button&gt;&lt;i data-lucide=&quot;chevron-down&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;多模态模型&lt;/button&gt;
+          &lt;button class=&quot;child&quot;&gt;&lt;i data-lucide=&quot;tag&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;视觉语言模型&lt;/button&gt;
+          &lt;button class=&quot;child&quot;&gt;&lt;i data-lucide=&quot;tag&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;评测&lt;/button&gt;
+          &lt;button&gt;&lt;i data-lucide=&quot;chevron-right&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;代码生成&lt;/button&gt;
+        &lt;/div&gt;
+      &lt;/aside&gt;
+      &lt;main class=&quot;lit-library-main&quot;&gt;
+        &lt;div class=&quot;lit-library-head&quot;&gt;&lt;h1&gt;我的文献库&lt;/h1&gt;&lt;div class=&quot;lit-library-tools&quot;&gt;&lt;button class=&quot;lit-quiet&quot;&gt;&lt;i data-lucide=&quot;download&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;导出&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;
+        &lt;div class=&quot;lit-library-search&quot;&gt;&lt;input value=&quot;搜索标题、作者或个人笔记&quot; aria-label=&quot;搜索文献库&quot;&gt;&lt;button class=&quot;lit-filter&quot;&gt;&lt;i data-lucide=&quot;search&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;搜索&lt;/button&gt;&lt;/div&gt;
+        &lt;div class=&quot;lit-status-tabs&quot;&gt;&lt;button class=&quot;active&quot;&gt;全部&lt;/button&gt;&lt;button&gt;未读&lt;/button&gt;&lt;button&gt;阅读中&lt;/button&gt;&lt;button&gt;已读&lt;/button&gt;&lt;/div&gt;
+        &lt;div class=&quot;lit-library-row&quot;&gt;&lt;input type=&quot;checkbox&quot; aria-label=&quot;选择文献&quot;&gt;&lt;div&gt;&lt;h3&gt;Multimodal Large Language Models: A Survey&lt;/h3&gt;&lt;p&gt;未读 · 多模态模型 / 视觉语言模型 · 2 个标签&lt;/p&gt;&lt;/div&gt;&lt;span class=&quot;lit-badge&quot;&gt;PDF 可用&lt;/span&gt;&lt;/div&gt;
+        &lt;div class=&quot;lit-library-row&quot;&gt;&lt;input type=&quot;checkbox&quot; aria-label=&quot;选择文献&quot;&gt;&lt;div&gt;&lt;h3&gt;The Landscape of Open Multimodal Learning&lt;/h3&gt;&lt;p&gt;阅读中 · 多模态模型 · 1 个标签&lt;/p&gt;&lt;/div&gt;&lt;span class=&quot;lit-badge&quot;&gt;PDF 可用&lt;/span&gt;&lt;/div&gt;
+        &lt;div class=&quot;lit-library-row&quot;&gt;&lt;input type=&quot;checkbox&quot; aria-label=&quot;选择文献&quot;&gt;&lt;div&gt;&lt;h3&gt;Grounding Language Models with Visual Evidence&lt;/h3&gt;&lt;p&gt;已读 · 多模态模型 / 评测 · 2 个标签&lt;/p&gt;&lt;/div&gt;&lt;span class=&quot;lit-badge neutral&quot;&gt;官网查看&lt;/span&gt;&lt;/div&gt;
+      &lt;/main&gt;
+      &lt;aside class=&quot;lit-note-panel&quot;&gt;
+        &lt;h2&gt;个人笔记&lt;/h2&gt;
+        &lt;p&gt;Multimodal Large Language Models: A Survey&lt;/p&gt;
+        &lt;textarea aria-label=&quot;Markdown 个人笔记&quot;&gt;## 阅读目标
+
+- 梳理主流架构分类
+- 比较常用评测基准
+
+## 关键结论
+
+多模态对齐质量仍然是模型泛化能力的关键限制。&lt;/textarea&gt;
+        &lt;div class=&quot;lit-note-status&quot;&gt;&lt;span&gt;Markdown&lt;/span&gt;&lt;span&gt;&lt;i data-lucide=&quot;check&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt; 已保存&lt;/span&gt;&lt;/div&gt;
+      &lt;/aside&gt;
+    &lt;/section&gt;
+
+    &lt;section class=&quot;lit-view lit-detail-page&quot; data-screen=&quot;detail&quot;&gt;
+      &lt;main class=&quot;lit-detail-main&quot;&gt;
+        &lt;button class=&quot;lit-back&quot; id=&quot;lit-back&quot;&gt;&lt;i data-lucide=&quot;arrow-left&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;返回搜索结果&lt;/button&gt;
+        &lt;h1 class=&quot;lit-paper-title&quot;&gt;Multimodal Large Language Models: A Survey&lt;/h1&gt;
+        &lt;div class=&quot;lit-detail-authors&quot;&gt;Yuan Li · Yue Huang · Junnan Li · ACM Computing Surveys · 2024&lt;/div&gt;
+        &lt;div class=&quot;lit-detail-actions&quot;&gt;&lt;button class=&quot;lit-primary&quot;&gt;&lt;i data-lucide=&quot;library-big&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;加入文献库&lt;/button&gt;&lt;button class=&quot;lit-quiet&quot;&gt;&lt;i data-lucide=&quot;file-down&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;导出 BibTeX&lt;/button&gt;&lt;button class=&quot;lit-quiet&quot;&gt;&lt;i data-lucide=&quot;file-down&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;导出 RIS&lt;/button&gt;&lt;/div&gt;
+        &lt;section class=&quot;lit-section&quot;&gt;&lt;h2&gt;基本信息&lt;/h2&gt;&lt;dl class=&quot;lit-data&quot;&gt;&lt;div&gt;&lt;dt&gt;DOI&lt;/dt&gt;&lt;dd&gt;10.1145/3658xxx&lt;/dd&gt;&lt;/div&gt;&lt;div&gt;&lt;dt&gt;文献类型&lt;/dt&gt;&lt;dd&gt;综述论文&lt;/dd&gt;&lt;/div&gt;&lt;div&gt;&lt;dt&gt;年份&lt;/dt&gt;&lt;dd&gt;2024&lt;/dd&gt;&lt;/div&gt;&lt;div&gt;&lt;dt&gt;引用量&lt;/dt&gt;&lt;dd&gt;386&lt;/dd&gt;&lt;/div&gt;&lt;/dl&gt;&lt;/section&gt;
+        &lt;section class=&quot;lit-section&quot;&gt;&lt;h2&gt;摘要&lt;/h2&gt;&lt;p&gt;本文系统梳理多模态大语言模型的发展脉络、核心架构、训练策略和评测方法，覆盖视觉语言理解、跨模态推理以及当前公开基准，并讨论可靠性、数据质量和计算成本等开放问题。&lt;/p&gt;&lt;/section&gt;
+        &lt;section class=&quot;lit-section&quot;&gt;&lt;h2&gt;全文获取&lt;/h2&gt;&lt;div class=&quot;lit-fulltext-state&quot;&gt;&lt;span&gt;arXiv 开放版本&lt;/span&gt;&lt;strong&gt;可由浏览器下载 PDF&lt;/strong&gt;&lt;/div&gt;&lt;button class=&quot;lit-primary&quot;&gt;&lt;i data-lucide=&quot;download&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;下载开放获取 PDF&lt;/button&gt;&lt;/section&gt;
+        &lt;section class=&quot;lit-section&quot;&gt;&lt;h2&gt;各数据源记录&lt;/h2&gt;&lt;div class=&quot;lit-source-record&quot;&gt;&lt;span&gt;OpenAlex · 主合并记录&lt;/span&gt;&lt;span&gt;元数据 + 开放获取状态&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;lit-source-record&quot;&gt;&lt;span&gt;Crossref&lt;/span&gt;&lt;span&gt;DOI + 出版信息&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;lit-source-record&quot;&gt;&lt;span&gt;arXiv&lt;/span&gt;&lt;span&gt;摘要 + PDF 地址&lt;/span&gt;&lt;/div&gt;&lt;/section&gt;
+      &lt;/main&gt;
+      &lt;aside class=&quot;lit-note-panel&quot;&gt;
+        &lt;h2&gt;个人笔记&lt;/h2&gt;
+        &lt;p&gt;登录后可保存并跨设备同步&lt;/p&gt;
+        &lt;textarea aria-label=&quot;Markdown 个人笔记&quot;&gt;## 阅读目标
+
+- 梳理模型架构
+- 记录常用评测数据集
+
+## 摘要笔记
+
+这篇综述适合作为研究方向的入口文献。&lt;/textarea&gt;
+        &lt;div class=&quot;lit-note-status&quot;&gt;&lt;span&gt;Markdown · 可被文献库搜索&lt;/span&gt;&lt;span&gt;&lt;i data-lucide=&quot;check&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt; 已保存&lt;/span&gt;&lt;/div&gt;
+      &lt;/aside&gt;
+    &lt;/section&gt;
+
+    &lt;div class=&quot;lit-toast&quot; id=&quot;lit-toast&quot; role=&quot;status&quot; aria-live=&quot;polite&quot;&gt;&lt;i data-lucide=&quot;info&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;span&gt;&lt;/span&gt;&lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;script&gt;
+    (() =&gt; {
+      const root = document.getElementById(&#x27;lit-product-concept&#x27;);
+      const views = [...root.querySelectorAll(&#x27;.lit-view&#x27;)];
+      const navButtons = [...root.querySelectorAll(&#x27;.lit-nav button&#x27;)];
+      const toast = root.querySelector(&#x27;#lit-toast&#x27;);
+      const showView = (name) =&gt; {
+        views.forEach(view =&gt; view.classList.toggle(&#x27;active&#x27;, view.dataset.screen === name));
+        navButtons.forEach(button =&gt; button.classList.toggle(&#x27;active&#x27;, button.dataset.view === name || (name === &#x27;detail&#x27; &amp;&amp; button.dataset.view === &#x27;discover&#x27;)));
+      };
+      const notify = (message) =&gt; {
+        toast.querySelector(&#x27;span&#x27;).textContent = message;
+        toast.classList.add(&#x27;show&#x27;);
+        clearTimeout(notify.timer);
+        notify.timer = setTimeout(() =&gt; toast.classList.remove(&#x27;show&#x27;), 1900);
+      };
+      navButtons.forEach(button =&gt; button.addEventListener(&#x27;click&#x27;, () =&gt; showView(button.dataset.view)));
+      root.querySelector(&#x27;#lit-saved-trigger&#x27;).addEventListener(&#x27;click&#x27;, () =&gt; root.querySelector(&#x27;#lit-saved-menu&#x27;).classList.toggle(&#x27;open&#x27;));
+      root.querySelector(&#x27;#lit-more&#x27;).addEventListener(&#x27;click&#x27;, event =&gt; {
+        root.querySelector(&#x27;#lit-more-panel&#x27;).classList.toggle(&#x27;open&#x27;);
+        event.currentTarget.classList.toggle(&#x27;active&#x27;);
+      });
+      root.querySelector(&#x27;#lit-oa&#x27;).addEventListener(&#x27;click&#x27;, event =&gt; event.currentTarget.classList.toggle(&#x27;active&#x27;));
+      root.querySelector(&#x27;#lit-save&#x27;).addEventListener(&#x27;click&#x27;, () =&gt; notify(&#x27;需要登录后保存检索，将前往独立登录页&#x27;));
+      root.querySelector(&#x27;#lit-login&#x27;).addEventListener(&#x27;click&#x27;, () =&gt; notify(&#x27;独立邮箱验证码登录页&#x27;));
+      root.querySelector(&#x27;#lit-add&#x27;).addEventListener(&#x27;click&#x27;, () =&gt; notify(&#x27;需要登录后加入文献库&#x27;));
+      root.querySelector(&#x27;#lit-search&#x27;).addEventListener(&#x27;click&#x27;, () =&gt; notify(&#x27;OpenAlex、Crossref、arXiv 正在分阶段返回结果&#x27;));
+      root.querySelector(&#x27;#lit-detail-open&#x27;).addEventListener(&#x27;click&#x27;, () =&gt; showView(&#x27;detail&#x27;));
+      root.querySelector(&#x27;#lit-back&#x27;).addEventListener(&#x27;click&#x27;, () =&gt; showView(&#x27;discover&#x27;));
+      root.querySelectorAll(&#x27;.lit-source-tabs button&#x27;).forEach(button =&gt; button.addEventListener(&#x27;click&#x27;, () =&gt; {
+        root.querySelectorAll(&#x27;.lit-source-tabs button&#x27;).forEach(item =&gt; item.classList.remove(&#x27;active&#x27;));
+        button.classList.add(&#x27;active&#x27;);
+      }));
+      root.querySelectorAll(&#x27;.lit-status-tabs button&#x27;).forEach(button =&gt; button.addEventListener(&#x27;click&#x27;, () =&gt; {
+        root.querySelectorAll(&#x27;.lit-status-tabs button&#x27;).forEach(item =&gt; item.classList.remove(&#x27;active&#x27;));
+        button.classList.add(&#x27;active&#x27;);
+      }));
+      const papers = {
+        survey: { title:&#x27;Multimodal Large Language Models: A Survey&#x27;, authors:&#x27;Yuan Li · Yue Huang · Junnan Li · 2024&#x27;, abstract:&#x27;系统梳理多模态大语言模型的核心架构、训练方式、评测基准与未来研究方向。&#x27;, doi:&#x27;10.1145/3658xxx&#x27;, citations:&#x27;386&#x27;, year:&#x27;2024&#x27;, sources:&#x27;3 个&#x27;, fulltext:&#x27;arXiv 开放 PDF&#x27;, state:&#x27;开放获取&#x27;, open:true },
+        landscape: { title:&#x27;The Landscape of Open Multimodal Learning&#x27;, authors:&#x27;A. Chen · S. Wang · K. Zhang · 2023&#x27;, abstract:&#x27;对开放多模态学习的模型、数据集和研究方向进行系统比较。&#x27;, doi:&#x27;10.48550/arXiv.2310.xxxx&#x27;, citations:&#x27;112&#x27;, year:&#x27;2023&#x27;, sources:&#x27;2 个&#x27;, fulltext:&#x27;arXiv 开放 PDF&#x27;, state:&#x27;开放获取&#x27;, open:true },
+        grounding: { title:&#x27;Grounding Language Models with Visual Evidence&#x27;, authors:&#x27;L. Smith · R. Kumar · 2022&#x27;, abstract:&#x27;研究如何利用视觉证据约束语言模型输出，并评估其对事实可靠性的影响。&#x27;, doi:&#x27;10.1109/TAI.2022.xxxx&#x27;, citations:&#x27;59&#x27;, year:&#x27;2022&#x27;, sources:&#x27;2 个&#x27;, fulltext:&#x27;前往 IEEE Xplore 官网&#x27;, state:&#x27;仅元数据&#x27;, open:false }
+      };
+      root.querySelectorAll(&#x27;.lit-result&#x27;).forEach(result =&gt; result.addEventListener(&#x27;click&#x27;, () =&gt; {
+        root.querySelectorAll(&#x27;.lit-result&#x27;).forEach(item =&gt; item.classList.remove(&#x27;selected&#x27;));
+        result.classList.add(&#x27;selected&#x27;);
+        const paper = papers[result.dataset.paper];
+        root.querySelector(&#x27;#lit-drawer-title&#x27;).textContent = paper.title;
+        root.querySelector(&#x27;#lit-drawer-authors&#x27;).textContent = paper.authors;
+        root.querySelector(&#x27;#lit-drawer-abstract&#x27;).textContent = paper.abstract;
+        root.querySelector(&#x27;#lit-doi&#x27;).textContent = paper.doi;
+        root.querySelector(&#x27;#lit-citations&#x27;).textContent = paper.citations;
+        root.querySelector(&#x27;#lit-year&#x27;).textContent = paper.year;
+        root.querySelector(&#x27;#lit-sources&#x27;).textContent = paper.sources;
+        root.querySelector(&#x27;#lit-fulltext&#x27;).textContent = paper.fulltext;
+        const state = root.querySelector(&#x27;#lit-drawer-state&#x27;);
+        state.textContent = paper.state;
+        state.classList.toggle(&#x27;neutral&#x27;, !paper.open);
+      }));
+      if (globalThis.Tweak) {
+        const design = { density: &#x27;舒适&#x27;, accent: &#x27;#087b6d&#x27; };
+        const render = () =&gt; {
+          root.style.setProperty(&#x27;--lit-accent&#x27;, design.accent);
+          root.style.setProperty(&#x27;--lit-accent-soft&#x27;, `color-mix(in srgb, ${design.accent} 17%, transparent)`);
+          root.dataset.density = design.density;
+        };
+        render();
+        const tweak = new Tweak({ container: root, onChange: render });
+        tweak.addSelect(design, &#x27;density&#x27;, { label: &#x27;列表密度&#x27;, options: [&#x27;舒适&#x27;, &#x27;紧凑&#x27;], reference: &#x27;results.density&#x27; });
+        tweak.addColorPicker(design, &#x27;accent&#x27;, { label: &#x27;强调色&#x27;, reference: &#x27;--lit-accent&#x27; });
+      }
+    })();
+  &lt;/script&gt;
+&lt;/div&gt;
+
+&lt;script src=&quot;https://unpkg.com/@floating-ui/core@1.7.3/dist/floating-ui.core.umd.min.js&quot;&gt;&lt;/script&gt;
+&lt;script src=&quot;https://unpkg.com/@floating-ui/dom@1.7.4/dist/floating-ui.dom.umd.min.js&quot;&gt;&lt;/script&gt;
+&lt;script&gt;
+(() =&gt; {
+  if (window.FloatingUIDOM == null) {
+    return;
+  }
+  const { autoUpdate, computePosition, flip, offset, shift, size } =
+    window.FloatingUIDOM;
+  const tooltipPlacements = new Set([&quot;top&quot;, &quot;right&quot;, &quot;bottom&quot;, &quot;left&quot;]);
+  const tooltipId = `codex-visualization-tooltip-${
+    window.crypto?.randomUUID?.() ?? Date.now().toString(36)
+  }`;
+  const tooltipGap = 5;
+  const hoverDelay = 700;
+  const skipDelay = 300;
+  let activeTrigger = null;
+  let pendingTrigger = null;
+  let tooltip = null;
+  let openTimeout = null;
+  let autoUpdateCleanup = null;
+  let positionRequest = 0;
+  let skipDelayUntil = 0;
+  let lastPointerWasTouch = false;
+  let pinnedByTouch = false;
+
+  const getTrigger = (target) =&gt;
+    target?.nodeType === Node.ELEMENT_NODE
+      ? target.closest(&quot;[data-tooltip]&quot;)
+      : null;
+  const containsTarget = (trigger, target) =&gt;
+    target?.nodeType != null &amp;&amp; trigger.contains(target);
+  const getContent = (trigger) =&gt;
+    trigger.getAttribute(&quot;data-tooltip&quot;)?.trim() ?? &quot;&quot;;
+  const getPlacement = (trigger) =&gt; {
+    const placement = trigger.getAttribute(&quot;data-tooltip-placement&quot;);
+    return tooltipPlacements.has(placement) ? placement : &quot;top&quot;;
+  };
+  const getTooltip = () =&gt; {
+    if (tooltip == null) {
+      tooltip = document.createElement(&quot;div&quot;);
+      tooltip.id = tooltipId;
+      tooltip.className = &quot;tooltip&quot;;
+      tooltip.setAttribute(&quot;role&quot;, &quot;tooltip&quot;);
+    }
+    return tooltip;
+  };
+  const setDescribedBy = (trigger, described) =&gt; {
+    const ids = new Set(
+      (trigger.getAttribute(&quot;aria-describedby&quot;) ?? &quot;&quot;)
+        .split(/\s+/)
+        .filter(Boolean),
+    );
+    if (described) {
+      ids.add(tooltipId);
+    } else {
+      ids.delete(tooltipId);
+    }
+    if (ids.size === 0) {
+      trigger.removeAttribute(&quot;aria-describedby&quot;);
+    } else {
+      trigger.setAttribute(&quot;aria-describedby&quot;, [...ids].join(&quot; &quot;));
+    }
+  };
+  const clearOpenTimeout = () =&gt; {
+    if (openTimeout != null) {
+      window.clearTimeout(openTimeout);
+      openTimeout = null;
+    }
+    pendingTrigger = null;
+  };
+  const closeTooltip = (activateSkipDelay = true) =&gt; {
+    clearOpenTimeout();
+    pinnedByTouch = false;
+    positionRequest += 1;
+    autoUpdateCleanup?.();
+    autoUpdateCleanup = null;
+    if (activeTrigger == null) {
+      return;
+    }
+    setDescribedBy(activeTrigger, false);
+    activeTrigger = null;
+    tooltip?.remove();
+    if (activateSkipDelay) {
+      skipDelayUntil = Date.now() + skipDelay;
+    }
+  };
+  const updatePosition = (trigger, floating) =&gt; {
+    const request = ++positionRequest;
+    void computePosition(trigger, floating, {
+      middleware: [
+        offset(tooltipGap),
+        flip({ padding: tooltipGap }),
+        shift({ padding: tooltipGap }),
+        size({
+          padding: tooltipGap,
+          apply({ availableHeight, availableWidth, elements }) {
+            elements.floating.style.setProperty(
+              &quot;--tooltip-available-width&quot;,
+              `${Math.max(0, availableWidth)}px`,
+            );
+            elements.floating.style.setProperty(
+              &quot;--tooltip-available-height&quot;,
+              `${Math.max(0, availableHeight)}px`,
+            );
+          },
+        }),
+      ],
+      placement: getPlacement(trigger),
+      strategy: &quot;fixed&quot;,
+    })
+      .then(({ x, y }) =&gt; {
+        if (activeTrigger !== trigger || request !== positionRequest) {
+          return;
+        }
+        const scale = window.devicePixelRatio || 1;
+        floating.style.transform = `translate(${Math.round(x * scale) / scale}px, ${Math.round(y * scale) / scale}px)`;
+        floating.style.visibility = &quot;visible&quot;;
+      })
+      .catch(() =&gt; {
+        if (activeTrigger === trigger &amp;&amp; request === positionRequest) {
+          closeTooltip(false);
+        }
+      });
+  };
+  const openTooltip = (trigger) =&gt; {
+    const content = getContent(trigger);
+    if (!trigger.isConnected || content.length === 0) {
+      return;
+    }
+    clearOpenTimeout();
+    if (activeTrigger === trigger) {
+      return;
+    }
+    closeTooltip();
+    const floating = getTooltip();
+    floating.textContent = content;
+    floating.style.visibility = &quot;hidden&quot;;
+    floating.style.transform = &quot;translate(0, 0)&quot;;
+    document.body.appendChild(floating);
+    activeTrigger = trigger;
+    setDescribedBy(trigger, true);
+    autoUpdateCleanup = autoUpdate(trigger, floating, () =&gt; {
+      updatePosition(trigger, floating);
+    });
+  };
+  const requestOpen = (trigger, immediate = false) =&gt; {
+    if (
+      getContent(trigger).length === 0 ||
+      activeTrigger === trigger ||
+      pendingTrigger === trigger
+    ) {
+      return;
+    }
+    clearOpenTimeout();
+    pendingTrigger = trigger;
+    const delay =
+      immediate || activeTrigger != null || Date.now() &lt; skipDelayUntil
+        ? 0
+        : hoverDelay;
+    if (delay === 0) {
+      openTooltip(trigger);
+      return;
+    }
+    openTimeout = window.setTimeout(() =&gt; {
+      openTimeout = null;
+      pendingTrigger = null;
+      openTooltip(trigger);
+    }, delay);
+  };
+  const handlePointerOpen = (event) =&gt; {
+    if (event.pointerType === &quot;touch&quot;) {
+      return;
+    }
+    const trigger = getTrigger(event.target);
+    if (trigger == null || containsTarget(trigger, event.relatedTarget)) {
+      return;
+    }
+    requestOpen(trigger);
+  };
+  const handlePointer = (event) =&gt; {
+    lastPointerWasTouch =
+      event.type === &quot;pointerdown&quot; &amp;&amp; event.pointerType === &quot;touch&quot;;
+  };
+  const handleTouchClick = (event) =&gt; {
+    const isTouch = event.pointerType === &quot;touch&quot; || lastPointerWasTouch;
+    lastPointerWasTouch = false;
+    if (!isTouch || event.detail === 0) {
+      return;
+    }
+    const trigger = getTrigger(event.target);
+    if (
+      trigger == null ||
+      !trigger.isConnected ||
+      getContent(trigger).length === 0 ||
+      (pinnedByTouch &amp;&amp; activeTrigger === trigger)
+    ) {
+      if (pinnedByTouch) {
+        closeTooltip();
+      }
+      return;
+    }
+    openTooltip(trigger);
+    pinnedByTouch = activeTrigger === trigger;
+    window.setTimeout(() =&gt; {
+      if (activeTrigger === trigger &amp;&amp; !trigger.isConnected) {
+        closeTooltip(false);
+      }
+    }, 0);
+  };
+  const handleLeave = (event) =&gt; {
+    if (pinnedByTouch) {
+      return;
+    }
+    const trigger = getTrigger(event.target);
+    if (trigger == null || containsTarget(trigger, event.relatedTarget)) {
+      return;
+    }
+    if (activeTrigger === trigger || pendingTrigger === trigger) {
+      closeTooltip();
+    }
+  };
+  const handleFocusIn = (event) =&gt; {
+    const trigger = getTrigger(event.target);
+    if (trigger?.matches(&quot;:focus-visible&quot;)) {
+      requestOpen(trigger, true);
+    }
+  };
+  const handleKeyDown = (event) =&gt; {
+    if (event.key === &quot;Escape&quot;) {
+      closeTooltip();
+    }
+  };
+  const handleContextMenu = (event) =&gt; {
+    lastPointerWasTouch = false;
+    const trigger = getTrigger(event.target);
+    if (activeTrigger === trigger || pendingTrigger === trigger) {
+      closeTooltip();
+    }
+  };
+  const destroy = () =&gt; {
+    closeTooltip(false);
+    lastPointerWasTouch = false;
+    document.removeEventListener(&quot;pointerover&quot;, handlePointerOpen);
+    document.removeEventListener(&quot;pointerdown&quot;, handlePointer);
+    document.removeEventListener(&quot;pointercancel&quot;, handlePointer);
+    document.removeEventListener(&quot;click&quot;, handleTouchClick);
+    document.removeEventListener(&quot;pointerout&quot;, handleLeave);
+    document.removeEventListener(&quot;focusin&quot;, handleFocusIn);
+    document.removeEventListener(&quot;focusout&quot;, handleLeave);
+    document.removeEventListener(&quot;keydown&quot;, handleKeyDown);
+    document.removeEventListener(&quot;contextmenu&quot;, handleContextMenu);
+    tooltip = null;
+  };
+
+  document.addEventListener(&quot;pointerover&quot;, handlePointerOpen);
+  document.addEventListener(&quot;pointerdown&quot;, handlePointer);
+  document.addEventListener(&quot;pointercancel&quot;, handlePointer);
+  document.addEventListener(&quot;click&quot;, handleTouchClick);
+  document.addEventListener(&quot;pointerout&quot;, handleLeave);
+  document.addEventListener(&quot;focusin&quot;, handleFocusIn);
+  document.addEventListener(&quot;focusout&quot;, handleLeave);
+  document.addEventListener(&quot;keydown&quot;, handleKeyDown);
+  document.addEventListener(&quot;contextmenu&quot;, handleContextMenu);
+  window.addEventListener(&quot;pagehide&quot;, destroy, { once: true });
+})();
+&lt;/script&gt;
+&lt;script id=&quot;codex-visualization-tabs&quot;&gt;
+(() =&gt; {
+  const selector = &#x27;.nav[role=&quot;tablist&quot;] [role=&quot;tab&quot;]&#x27;;
+  const disabled = &#x27;:disabled,[aria-disabled=&quot;true&quot;]&#x27;;
+  const selectTab = (selected) =&gt; {
+    const panelId = selected.getAttribute(&quot;aria-controls&quot;);
+    for (const tab of selected.closest(&#x27;[role=&quot;tablist&quot;]&#x27;).querySelectorAll(&#x27;[role=&quot;tab&quot;]&#x27;)) {
+      const active = tab === selected;
+      tab.classList.toggle(&quot;active&quot;, active);
+      tab.setAttribute(&quot;aria-selected&quot;, String(active));
+      const id = tab.getAttribute(&quot;aria-controls&quot;);
+      const panel = id &amp;&amp; document.getElementById(id);
+      if (panel != null) {
+        panel.hidden = id !== panelId;
+        if (!panel.hidden &amp;&amp; selected.id) {
+          panel.setAttribute(&quot;aria-labelledby&quot;, selected.id);
+        }
+      }
+    }
+  };
+  const interact = (event) =&gt; {
+    const tab = event.target?.closest?.(selector);
+    if (event.defaultPrevented || tab == null || tab.matches(disabled)) {
+      return;
+    }
+    if (event.type === &quot;click&quot;) {
+      selectTab(tab);
+      return;
+    }
+    const tabs = Array.from(
+      tab.closest(&#x27;[role=&quot;tablist&quot;]&#x27;).querySelectorAll(&#x27;[role=&quot;tab&quot;]&#x27;),
+    ).filter((candidate) =&gt; !candidate.matches(disabled));
+    const current = tabs.indexOf(tab);
+    let next;
+    if (event.key === &quot;ArrowRight&quot; || event.key === &quot;ArrowDown&quot;) {
+      next = (current + 1) % tabs.length;
+    } else if (event.key === &quot;ArrowLeft&quot; || event.key === &quot;ArrowUp&quot;) {
+      next = (current + tabs.length - 1) % tabs.length;
+    } else if (event.key === &quot;Home&quot;) {
+      next = 0;
+    } else if (event.key === &quot;End&quot;) {
+      next = tabs.length - 1;
+    } else {
+      return;
+    }
+    event.preventDefault();
+    tabs[next].focus();
+    selectTab(tabs[next]);
+  };
+
+  for (const list of document.querySelectorAll(&#x27;.nav[role=&quot;tablist&quot;]&#x27;)) {
+    const selected =
+      list.querySelector(&#x27;[role=&quot;tab&quot;][aria-selected=&quot;true&quot;]&#x27;) ??
+      list.querySelector(&#x27;[role=&quot;tab&quot;].active&#x27;) ??
+      list.querySelector(&#x27;[role=&quot;tab&quot;]&#x27;);
+    if (selected != null) {
+      selectTab(selected);
+    }
+  }
+  document.addEventListener(&quot;click&quot;, interact);
+  document.addEventListener(&quot;keydown&quot;, interact);
+  window.addEventListener(&quot;pagehide&quot;, () =&gt; {
+    document.removeEventListener(&quot;click&quot;, interact);
+    document.removeEventListener(&quot;keydown&quot;, interact);
+  }, { once: true });
+})();
+&lt;/script&gt;
+&lt;script id=&quot;codex-visualization-lucide&quot; async src=&quot;https://unpkg.com/lucide@1.17.0/dist/umd/lucide.js&quot;&gt;&lt;/script&gt;
+&lt;script&gt;
+(() =&gt; {
+  const initialize = () =&gt; {
+    globalThis.lucide?.createIcons({ attrs: { width: 16, height: 16 } });
+  };
+  if (globalThis.lucide != null) {
+    initialize();
+    return;
+  }
+  document
+    .getElementById(&quot;codex-visualization-lucide&quot;)
+    ?.addEventListener(&quot;load&quot;, initialize, { once: true });
+})();
+&lt;/script&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe>
+</body>
+</html>
