@@ -1,0 +1,37 @@
+# Keep private project documentation and local verification artifacts out of deployments.
+*.md
+*.png
+.vercel-symlink-workaround.cjs
+responsive-screenshots/
+test/
+e2e/
+test-results/
+coverage/
+playwright-report/
+.pnpm-store/
+node_modules/
+.next/
+supabase/volumes/
+
+# Never upload local environment files or credentials.
+.env*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.secret
+secrets/
+credentials/
+*-secret*.json
+secrets*.json
+credentials*.json
+service-account*.json
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.sqlite-shm
+*.sqlite-wal
